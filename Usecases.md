@@ -1,5 +1,3 @@
-# Use-Cases
-
 ### I.1 Market initialization
 
 1.  ***<u>Actors:</u>** User.*
