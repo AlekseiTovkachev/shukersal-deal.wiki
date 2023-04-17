@@ -1,63 +1,63 @@
 ### I.1 Market initialization
 
-1.  ***<u>Actors:</u>** User.*
+1.  **\*<u>Actors:</u>** User.\*
 
-2.  ***<u>Post-conditions:</u>***
+2.  **_<u>Post-conditions:</u>_**
 
-    1.  *A market that compiles all integrity rules was initiated.*
+    1.  _A market that compiles all integrity rules was initiated._
 
-3.  ***<u>Actions</u>**:*
+3.  **\*<u>Actions</u>**:\*
 
-    1.  *The user enters the market.*
+    1.  _The user enters the market._
 
-    2.  *The user is identified as a guest.*
+    2.  _The user is identified as a guest._
 
 ### I.2. a. Modifying an external service connection
 
-1.  ***<u>Actor</u>**: Admin*
+1.  **\*<u>Actor</u>**: Admin\*
 
-2.  ***<u>Post-conditions:</u>***
+2.  **_<u>Post-conditions:</u>_**
 
-    1.  *The connection with the external service is updated.*
+    1.  _The connection with the external service is updated._
 
-3.  ***<u>Actions:</u>***
+3.  **_<u>Actions:</u>_**
 
-    1.  *The admin wants to modify the connection with an external
-        service.*
+    1.  _The admin wants to modify the connection with an external
+        service._
 
-    2.  *The admin enters the external service’s id.*
+    2.  _The admin enters the external service’s id._
 
-    3.  *The admin selects the field he wants to modify (name, contact
-        number)*
+    3.  _The admin selects the field he wants to modify (name, contact
+        number)_
 
-    4.  *The admin enters the new name/contact number.*
+    4.  _The admin enters the new name/contact number._
 
-    5.  *A message confirming the modifications is displayed to the
-        admin.*
+    5.  _A message confirming the modifications is displayed to the
+        admin._
 
-4.  ***<u>Alternatives:</u>***
+4.  **_<u>Alternatives:</u>_**
 
-    1.  *A connection to an external service with the entered id doesn’t
-        exist.*
+    1.  _A connection to an external service with the entered id doesn’t
+        exist._
 
-        1.  *An informative message is displayed.*
+        1.  _An informative message is displayed._
 
-        2.  *The modification is aborted.*
+        2.  _The modification is aborted._
 
-    2.  *An external service with the new name already exists in the
-        system.*
+    2.  _An external service with the new name already exists in the
+        system._
 
-        1.  *An informative message is displayed.*
+        1.  _An informative message is displayed._
 
-        2.  *The modification is aborted.*
+        2.  _The modification is aborted._
 
-    3.  *The modified property is invalid.*
+    3.  _The modified property is invalid._
 
-        1.  *An informative message is displayed.*
+        1.  _An informative message is displayed._
 
-        2.  *The modification is aborted.*
+        2.  _The modification is aborted._
 
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -112,38 +112,38 @@ service.</em></td>
 
 ### I.2. b. Adding an external service connection
 
-1.  ***<u>Actor:</u>** Admin*
+1.  **\*<u>Actor:</u>** Admin\*
 
-2.  ***<u>Post-conditions:</u>***
+2.  **_<u>Post-conditions:</u>_**
 
-    1.  *The connection with the external service is added.*
+    1.  _The connection with the external service is added._
 
-3.  ***<u>Actions:</u>***
+3.  **_<u>Actions:</u>_**
 
-    1.  *The admin wants to add a connection with an external service.*
+    1.  _The admin wants to add a connection with an external service._
 
-    2.  *The admin selects between payment and delivery service.*
+    2.  _The admin selects between payment and delivery service._
 
-    3.  *The admin enters the name and contact number.*
+    3.  _The admin enters the name and contact number._
 
-    4.  *A message confirming the addition is displayed to the admin.*
+    4.  _A message confirming the addition is displayed to the admin._
 
-4.  ***<u>Alternatives:</u>***
+4.  **_<u>Alternatives:</u>_**
 
-    1.  *An external service with the entered name already exists in the
-        system.*
+    1.  _An external service with the entered name already exists in the
+        system._
 
-        1.  *An informative message is displayed.*
+        1.  _An informative message is displayed._
 
-        2.  *The modification is aborted.*
+        2.  _The modification is aborted._
 
-    2.  *The name/contact number is invalid.*
+    2.  _The name/contact number is invalid._
 
-        1.  *An informative message is displayed.*
+        1.  _An informative message is displayed._
 
-        2.  *The modification is aborted.*
+        2.  _The modification is aborted._
 
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -191,53 +191,37 @@ with the same name already exists.</em></td>
 
 ### I.2. c. Removing an external service connection
 
-1.  *<u>**Actor**:</u> Admin*
+1.  _<u>**Actor**:</u> Admin_
 
-2.  ***<u>Post-conditions:</u>***
+2.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The connection with the external service is removed._
 
-1.  *The connection with the external service is removed.*
+3.  **_<u>Actions:</u>_**
 
-<!-- -->
+    1.  _The admin wants to remove a connection with an external service._
 
-3.  ***<u>Actions:</u>***
+    2.  _The admin enters the external service’s id._
 
-<!-- -->
+    3.  _A message confirming the addition is displayed to the admin._
 
-1.  *The admin wants to remove a connection with an external service.*
+4.  **_<u>Alternatives:</u>_**
 
-2.  *The admin enters the external service’s id.*
+    1.  _An external service with the entered id doesn’t exist in the
+        system._
 
-3.  *A message confirming the addition is displayed to the admin.*
+            1.  *An informative message is displayed.*
 
-<!-- -->
+            2.  *The modification is aborted.*
 
-4.  ***<u>Alternatives:</u>***
+5.  _The connection is to the only delivery/payment service available in
+    the system._
 
-<!-- -->
+    1.  _An informative message is displayed._
 
-1.  *An external service with the entered id doesn’t exist in the
-    system.*
+    2.  _The modification is aborted._
 
-<!-- -->
-
-1.  *An informative message is displayed.*
-
-2.  *The modification is aborted.*
-
-<!-- -->
-
-2.  *The connection is to the only delivery/payment service available in
-    the system.*
-
-<!-- -->
-
-1.  *An informative message is displayed.*
-
-2.  *The modification is aborted.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -283,58 +267,38 @@ delivery service available in the system.</em></td>
 
 ### I.3 Process payment via external service
 
-1.  ***<u>Actors:</u>** External payment system.*
+1.  **\*<u>Actors:</u>** External payment system.\*
 
-2.  ***<u>Pre-conditions</u>**:*
+2.  **\*<u>Pre-conditions</u>**:\*
 
-<!-- -->
+    1.  _A shipping is confirmed._
 
-1.  *A shipping is confirmed.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The payment was made._
 
-3.  ***<u>Post-conditions:</u>***
-
-<!-- -->
-
-1.  *The payment was made.*
-
-<!-- -->
-
-4.  ***<u>Parameters</u>**: Transaction details (amount, credit card
+4.  **\*<u>Parameters</u>**: Transaction details (amount, credit card
     number, expiration date, cvc, full name and Id of the card’s
-    holder), payment service id.*
+    holder), payment service id.\*
 
-5.  ***<u>Actions</u>**:*
+5.  **\*<u>Actions</u>**:\*
 
-<!-- -->
+    1.  _The System approaches the external payment service._
 
-1.  *The System approaches the external payment service.*
+        1.  _The referral includes the transaction details._
 
-<!-- -->
+    2.  _The External payment service returns confirmation that the payment
+        was successful._
 
-1.  *The referral includes the transaction details.*
+6.  **\*<u>Alternatives</u>**:\*
 
-<!-- -->
+    1.  _The billing failed._
 
-2.  *The External payment service returns confirmation that the payment
-    was successful.*
+    2.  _The billing is aborted._
 
-<!-- -->
+    3.  _The external system rejects the payment._
 
-6.  ***<u>Alternatives</u>**:*
-
-<!-- -->
-
-1.  *The billing failed.*
-
-<!-- -->
-
-1.  *The billing is aborted.*
-
-2.  *The external system rejects the payment.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -370,56 +334,36 @@ payment was successful.</em></p></li>
 
 ### I.4 Process delivery via external service
 
-1.  *<u>**Actors**:</u> External delivery system**.***
+1.  \*<u>**Actors**:</u> External delivery system**.\***
 
-2.  ***<u>Pre-conditions</u>**:*
+2.  **\*<u>Pre-conditions</u>**:\*
 
-<!-- -->
+    1.  _The user has at least one item in his cart._
 
-1.  *The user has at least one item in his cart.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The delivery was confirmed._
 
-3.  ***<u>Post-conditions:</u>***
-
-<!-- -->
-
-1.  *The delivery was confirmed.*
-
-<!-- -->
-
-4.  ***<u>Parameters</u>**: Delivery details (receiver’s full name,
+4.  **\*<u>Parameters</u>**: Delivery details (receiver’s full name,
     phone number, address, and postal code), items to be delivered,
-    delivery service id.*
+    delivery service id.\*
 
-5.  ***<u>Actions</u>**:*
+5.  **\*<u>Actions</u>**:\*
 
-<!-- -->
+    1.  _The System approaches the external delivery service._
 
-1.  *The System approaches the external delivery service.*
+        1.  _The referral includes the delivery details._
 
-<!-- -->
+    2.  _The External delivery service returns a confirmation that the
+        delivery is possible._
 
-1.  *The referral includes the delivery details.*
+6.  **\*<u>Alternatives</u>**:\*
 
-<!-- -->
+    1.  _The delivery is not possible._
 
-2.  *The External delivery service returns a confirmation that the
-    delivery is possible.*
+        1.  _The external system declines the delivery._
 
-<!-- -->
-
-6.  ***<u>Alternatives</u>**:*
-
-<!-- -->
-
-1.  *The delivery is not possible.*
-
-<!-- -->
-
-1.  *The external system declines the delivery.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -453,50 +397,32 @@ delivery is possible.</em></p></li>
 
 ### I.5/I.6 Receiving a notification.
 
-1.  ***<u>Actor:</u>** Member*
+1.  **\*<u>Actor:</u>** Member\*
 
-2.  ***<u>Pre-conditions</u>**:*
+2.  **\*<u>Pre-conditions</u>**:\*
 
-<!-- -->
+    1.  _An event that concerns the member occurred._
 
-1.  *An event that concerns the member occurred.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The member received the notification._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Actions</u>**:\*
 
-<!-- -->
+    1.  _The member was visiting the market at the time the event occurred._
 
-1.  *The member received the notification.*
+    2.  _The member is alerted by the real time notification and can read
+        its content._
 
-<!-- -->
+5.  **_<u>Alternatives:</u>_**
 
-4.  ***<u>Actions</u>**:*
+    1.  _The member was not visiting the market at the time the event
+        occurred._
 
-<!-- -->
+            1.  *The member will receive the halted notification the next time he
+            logs in to the market.*
 
-1.  *The member was visiting the market at the time the event occurred.*
-
-<!-- -->
-
-1.  *The member is alerted by the real time notification and can read
-    its content.*
-
-<!-- -->
-
-5.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *The member was not visiting the market at the time the event
-    occurred.*
-
-<!-- -->
-
-1.  *The member will receive the halted notification the next time he
-    logs in to the market.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -537,23 +463,17 @@ of the purchase the next time he logs in to the market.</em></p></li>
 
 ### II.1.1 Enter as a guest
 
-1.  ***<u>Actor:</u>** Unsigned user*
+1.  **\*<u>Actor:</u>** Unsigned user\*
 
-2.  ***<u>Post-conditions:</u>***
+2.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _A new guest instance will be created._
 
-1.  *A new guest instance will be created.*
+3.  **\*<u>Actions</u>**:\*
 
-<!-- -->
+    1.  _Create a new guest object that is related to the client’s IP._
 
-3.  ***<u>Actions</u>**:*
-
-<!-- -->
-
-1.  *Create a new guest object that is related to the client’s IP.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -586,35 +506,25 @@ to enter as a guest</em></td>
 </tbody>
 </table>
 
-### 
+###
 
 ### II.1.2 Logout
 
-1.  ***<u>Actor:</u>** Member*
+1.  **\*<u>Actor:</u>** Member\*
 
-2.  ***<u>Pre-conditions</u>**:*
+2.  **\*<u>Pre-conditions</u>**:\*
 
-<!-- -->
+    1.  _The member is logged in._
 
-1.  *The member is logged in.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The member is logged out._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Actions</u>**:\*
 
-<!-- -->
+    1.  _Remove the client information from the member object._
 
-1.  *The member is logged out.*
-
-<!-- -->
-
-4.  ***<u>Actions</u>**:*
-
-<!-- -->
-
-1.  *Remove the client information from the member object.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -647,51 +557,35 @@ to enter as a guest</em></td>
 
 ### II.1.3 Sign-Up
 
-1.  ***<u>Actor:</u>** Guest*
+1.  **\*<u>Actor:</u>** Guest\*
 
-2.  ***<u>Pre-conditions</u>**:*
+2.  **\*<u>Pre-conditions</u>**:\*
 
-<!-- -->
+    1.  _The user is a guest (not a member)._
 
-1.  *The user is a guest (not a member).*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _A new member instance is created with the guest’s cart and
+        purchases._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** Username, password.\*
 
-<!-- -->
+5.  **\*<u>Actions</u>**:\*
 
-1.  *A new member instance is created with the guest’s cart and
-    > purchases.*
+    1.  _Check if the username is available._
 
-<!-- -->
+    2.  _Create a new member instance with the shopping cart and purchases
+        the guest had with the username and password inserted._
 
-4.  ***<u>Parameters:</u>** Username, password.*
+    3.  _Remove the guest instance from the market._
 
-5.  ***<u>Actions</u>**:*
+6.  **_<u>Alternatives:</u>_**
 
-<!-- -->
+    1.  _Found the same username in the market as inserted._
 
-1.  *Check if the username is available.*
+        1.  _Display an error message._
 
-2.  *Create a new member instance with the shopping cart and purchases
-    > the guest had with the username and password inserted.*
-
-3.  *Remove the guest instance from the market.*
-
-<!-- -->
-
-6.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *Found the same username in the market as inserted.*
-
-<!-- -->
-
-1.  *Display an error message.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -732,49 +626,33 @@ to enter as a guest</em></td>
 
 ### II.1.4 Login
 
-1.  ***<u>Actor:</u>** Guest*
+1.  **\*<u>Actor:</u>** Guest\*
 
-2.  ***<u>Pre-conditions</u>**:*
+2.  **\*<u>Pre-conditions</u>**:\*
 
-<!-- -->
+    1.  _The user is a guest (not a member)_
 
-1.  *The user is a guest (not a member)*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The guest is logged in._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** Username, password.\*
 
-<!-- -->
+5.  **\*<u>Actions</u>**:\*
 
-1.  *The guest is logged in.*
+    1.  _Check for a member with the same username and password as given._
 
-<!-- -->
+    2.  _Attach the found member to the client._
 
-4.  ***<u>Parameters:</u>** Username, password.*
+    3.  _Send back the related information of the member to the client._
 
-5.  ***<u>Actions</u>**:*
+6.  **_<u>Alternatives:</u>_**
 
-<!-- -->
+    1.  _Failed to find a member with the given username and password._
 
-1.  *Check for a member with the same username and password as given.*
+        1.  _Display an error message._
 
-2.  *Attach the found member to the client.*
-
-3.  *Send back the related information of the member to the client.*
-
-<!-- -->
-
-6.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *Failed to find a member with the given username and password.*
-
-<!-- -->
-
-1.  *Display an error message.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -816,15 +694,13 @@ and password</em></td>
 
 ### II.2.1 Getting shops and products information
 
-1.  ***<u>Actor:</u>** User*
+1.  **\*<u>Actor:</u>** User\*
 
-2.  ***<u>Actions</u>**:*
+2.  **\*<u>Actions</u>**:\*
 
-<!-- -->
+    1.  _Get all the stores and their products._
 
-1.  *Get all the stores and their products.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -848,28 +724,26 @@ and password</em></td>
 </tbody>
 </table>
 
-### 
+###
 
 ### II.2.2 Searching products
 
-1.  ***<u>Actor:</u>** User*
+1.  **\*<u>Actor:</u>** User\*
 
-2.  ***<u>Parameters:</u>** Search string, list of constraints*
+2.  **\*<u>Parameters:</u>** Search string, list of constraints\*
 
-3.  ***<u>Actions</u>**:*
+3.  **\*<u>Actions</u>**:\*
 
-<!-- -->
+    1.  _Get all products from every store._
 
-1.  *Get all products from every store.*
+    2.  _For each constraint, remove the irrelevant product._
 
-2.  *For each constraint, remove the irrelevant product.*
+    3.  _Search for products that the search string is their category/ their
+        name/ part of their name._
 
-3.  *Search for products that the search string is their category/ their
-    name/ part of their name.*
+    4.  _Return the result to the user._
 
-4.  *Return the result to the user.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -927,28 +801,22 @@ filters</em></td>
 
 ### II.2.3 Adding a new item to the basket
 
-1.  ***<u>Actors:</u>** User*
+1.  **\*<u>Actors:</u>** User\*
 
-2.  ***<u>Post-conditions:</u>***
+2.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _An item with a given ID is added to the shop’s basket that belongs
+        to the User._
 
-1.  *An item with a given ID is added to the shop’s basket that belongs
-    to the User.*
+3.  **\*<u>Parameters:</u>** Item ID number, shop ID number\*
 
-<!-- -->
+4.  **_<u>Actions:</u>_**
 
-3.  ***<u>Parameters:</u>** Item ID number, shop ID number*
+    1.  _User: Choose an item from the shop list_
 
-4.  ***<u>Actions:</u>***
+    2.  _System: Add the item’s ID into the corresponding shop basket._
 
-<!-- -->
-
-1.  *User: Choose an item from the shop list*
-
-2.  *System: Add the item’s ID into the corresponding shop basket.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -984,48 +852,32 @@ another (not the actor) user.</em></td>
 
 ### II.2.4 Removing an item from the basket
 
-1.  ***<u>Actors:</u>** User*
+1.  **\*<u>Actors:</u>** User\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _User has at least one non-empty shop basket._
 
-1.  *User has at least one non-empty shop basket.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _An item with a given ID is removed from the shop’s basket that
+        belongs to the User._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** Item ID number, shop ID number\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *An item with a given ID is removed from the shop’s basket that
-    belongs to the User.*
+    1.  _User: Choose an item from the shop basket._
 
-<!-- -->
+    2.  _System: Remove the item from the corresponding shop basket._
 
-4.  ***<u>Parameters:</u>** Item ID number, shop ID number*
+6.  **_<u>Alternatives:</u>_**
 
-5.  ***<u>Actions:</u>***
+    1.  _The item is not in the basket._
 
-<!-- -->
+        1.  _Display an error message._
 
-1.  *User: Choose an item from the shop basket.*
-
-2.  *System: Remove the item from the corresponding shop basket.*
-
-<!-- -->
-
-6.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *The item is not in the basket.*
-
-<!-- -->
-
-1.  *Display an error message.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1063,151 +915,111 @@ another (not the actor) user.</em></td>
 </tbody>
 </table>
 
-### 
+###
 
 ### II.2.5 Purchase a shopping cart
 
-1.  ***<u>Actor:</u>** User*
+1.  **\*<u>Actor:</u>** User\*
 
-2.  ***<u>Pre-Conditions</u>**:*
+2.  **\*<u>Pre-Conditions</u>**:\*
 
-<!-- -->
+    1.  _The user has at least one item in his shopping cart_
 
-1.  *The user has at least one item in his shopping cart*
+3.  **_<u>Post-Conditions:</u>_**
 
-<!-- -->
+    1.  _The user’s shopping cart is empty._
 
-3.  ***<u>Post-Conditions:</u>***
+    2.  _The shops’ inventory is updated._
 
-<!-- -->
+    3.  _The purchase is documented in the user’s and in the shop’s purchase
+        history._
 
-1.  *The user’s shopping cart is empty.*
+4.  **\*<u>Parameters:</u>** Shopping cart, user id\*
 
-2.  *The shops’ inventory is updated.*
+5.  **\*<u>Actions</u>**:\*
 
-3.  *The purchase is documented in the user’s and in the shop’s purchase
-    history.*
+    1.  _The user wants to purchase the items in his shopping cart._
 
-<!-- -->
+    2.  _For each shopping basket in the shopping cart:_
 
-4.  ***<u>Parameters:</u>** Shopping cart, user id*
+6.  _The system verifies that the purchase policy of the store is
+    adhered to._
 
-5.  ***<u>Actions</u>**:*
+7.  _The system verifies that the quantity of each item in the basket
+    doesn’t exceed the amount in stock._
 
-<!-- -->
-
-1.  *The user wants to purchase the items in his shopping cart.*
-
-2.  *For each shopping basket in the shopping cart:*
-
-<!-- -->
-
-1.  *The system verifies that the purchase policy of the store is
-    adhered to.*
-
-2.  *The system verifies that the quantity of each item in the basket
-    doesn’t exceed the amount in stock.*
-
-3.  *[(See Check availability in stock)](\l)The system displays both
+8.  _[(See Check availability in stock)](\l)The system displays both
     full and final prices of the items in the shopping basket according
-    to the store’s discount policy.*
+    to the store’s discount policy._
 
-<!-- -->
+9.  _The system displays the total price of the purchase._
 
-3.  *The system displays the total price of the purchase.*
+10. _The user chooses an available delivery service._
 
-4.  *The user chooses an available delivery service.*
+11. _The user enters the receiver’s full name, phone number, address,
+    and postal code._
 
-5.  *The user enters the receiver’s full name, phone number, address,
-    and postal code.*
+12. _The shipping is confirmed by the delivery service._
 
-6.  *The shipping is confirmed by the delivery service.*
+13. _The user chooses a payment service._
 
-7.  *The user chooses a payment service.*
+14. _The user enters payment details: credit card number, expiration
+    date, cvc, full name and Id of the card’s holder._
 
-8.  *The user enters payment details: credit card number, expiration
-    date, cvc, full name and Id of the card’s holder.*
+15. _The system approaches an external payment service._
 
-9.  *The system approaches an external payment service.*
+16. _The payment is confirmed by the payment service._
 
-10. *The payment is confirmed by the payment service.*
+17. _For each shopping basket in the shopping cart:_
 
-11. *For each shopping basket in the shopping cart:*
+    1.  _The appropriate store’s inventory is updated._
 
-<!-- -->
+    2.  _The system notifies the appropriate shop’s owners that items were
+        purchased from their shop._
 
-1.  *The appropriate store’s inventory is updated.*
+18. _The system displays a purchase confirmation message to the user._
 
-2.  *The system notifies the appropriate shop’s owners that items were
-    purchased from their shop.*
+19. _The seller receives his payment._
 
-<!-- -->
+20. _The shopping cart is emptied._
 
-12. *The system displays a purchase confirmation message to the user.*
+21. **_<u>Alternatives:</u>_**
 
-13. *The seller receives his payment.*
+    1.  _At least one of the shopping baskets doesn’t follow the purchase
+        policy of the appropriate store._
 
-14. *The shopping cart is emptied.*
+            1.  *An informative message is displayed to the user.*
 
-<!-- -->
+            2.  *The purchase is canceled.*
 
-6.  ***<u>Alternatives:</u>***
+    2.  _At least one of the items in the cart is out of stock._
 
-<!-- -->
+        1.  _An informative message is displayed to the user._
 
-1.  *At least one of the shopping baskets doesn’t follow the purchase
-    policy of the appropriate store.*
+        2.  _The purchase is canceled._
 
-<!-- -->
+    3.  _At least one of the details the user entered in step 5/8 is
+        invalid._
 
-1.  *An informative message is displayed to the user.*
+            1.  *An informative message is displayed to the user.*
 
-2.  *The purchase is canceled.*
+            2.  *The user re-enters the details.*
 
-<!-- -->
+            3.  *Continue to step 6/9 respectively.*
 
-2.  *At least one of the items in the cart is out of stock.*
+    4.  _The shipping is not confirmed by the external delivery service._
 
-<!-- -->
+        1.  _An informative message is displayed to the user._
 
-1.  *An informative message is displayed to the user.*
+        2.  _Back to step 4._
 
-2.  *The purchase is canceled.*
+    5.  _The payment is rejected by the external payment service._
 
-<!-- -->
+        1.  _An informative message is displayed to the user._
 
-3.  *At least one of the details the user entered in step 5/8 is
-    invalid.*
+        2.  _Back to step 7._
 
-<!-- -->
-
-1.  *An informative message is displayed to the user.*
-
-2.  *The user re-enters the details.*
-
-3.  *Continue to step 6/9 respectively.*
-
-<!-- -->
-
-4.  *The shipping is not confirmed by the external delivery service.*
-
-<!-- -->
-
-1.  *An informative message is displayed to the user.*
-
-2.  *Back to step 4.*
-
-<!-- -->
-
-5.  *The payment is rejected by the external payment service.*
-
-<!-- -->
-
-1.  *An informative message is displayed to the user.*
-
-2.  *Back to step 7.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1256,69 +1068,50 @@ stock.</em></td>
 </tbody>
 </table>
 
-#### 
+####
 
-#### 
+####
 
-#### 
+####
 
 #### <span dir="rtl"> </span>Check availability in stock
 
-1.  ***<u>Actors:</u>** Store owner*
+1.  **\*<u>Actors:</u>** Store owner\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The store owner has inventory management permissions over the
+        specified store._
 
-1.  *The store owner has inventory management permissions over the
-    specified store.*
+3.  **\*<u>Parameters:</u>** Store id, a list of products and the desired
+    quantities.\*
 
-<!-- -->
+4.  **_<u>Actions:</u>_**
 
-3.  ***<u>Parameters:</u>** Store id, a list of products and the desired
-    quantities.*
+    1.  _For each product:_
 
-4.  ***<u>Actions:</u>***
+        1.  _The system checks if the quantity in stock is equal to or greater
+            than the desired quantity._
 
-<!-- -->
+    2.  _The system confirms that all the listed products are available._
 
-1.  *For each product:*
+5.  **_<u>Alternatives:</u>_**
 
-<!-- -->
+    1.  _At least one of the items in the cart is out of stock._
 
-1.  *The system checks if the quantity in stock is equal to or greater
-    than the desired quantity.*
-
-<!-- -->
-
-2.  *The system confirms that all the listed products are available.*
-
-<!-- -->
-
-5.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *At least one of the items in the cart is out of stock.*
-
-<!-- -->
-
-1.  *An informative message is displayed to the store owner.  
-    *
+        1.  _An informative message is displayed to the store owner._
 
 ### II.3.1 Log-out
 
-1.  ***<u>Actors:</u>** Member*
+1.  **\*<u>Actors:</u>** Member\*
 
-2.  ***<u>Post conditions</u>**: The member is not logged in.*
+2.  **\*<u>Post conditions</u>**: The member is not logged in.\*
 
-3.  ***<u>Actions:</u>***
+3.  **_<u>Actions:</u>_**
 
-<!-- -->
+    1.  _Member: Logs out of the system_
 
-1.  *Member: Logs out of the system*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1351,28 +1144,22 @@ stock.</em></td>
 
 ### II.3.2 Opening a store
 
-1.  ***<u>Actors:</u>** Member, System*
+1.  **\*<u>Actors:</u>** Member, System\*
 
-2.  ***<u>Post-conditions:</u>***
+2.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The new store is opened with the member as its founder._
 
-1.  *The new store is opened with the member as its founder.*
+3.  **\*<u>Parameters:</u>** Unique (unused) store name\*
 
-<!-- -->
+4.  **_<u>Actions:</u>_**
 
-3.  ***<u>Parameters:</u>** Unique (unused) store name*
+    1.  _Member: Opens a store._
 
-4.  ***<u>Actions:</u>***
+    2.  _The system grants the user the shop founder permissions for the
+        store he opened._
 
-<!-- -->
-
-1.  *Member: Opens a store.*
-
-2.  *The system grants the user the shop founder permissions for the
-    store he opened.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1407,45 +1194,31 @@ used</em></td>
 
 ### II.3.3/II.3.4 Writing reviews about purchased products or rating the products
 
-1.  ***<u>Actors:</u>** Member*
+1.  **\*<u>Actors:</u>** Member\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The member has bought at least one item._
 
-1.  *The member has bought at least one item.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The item receives a review written by the user._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** item ID number, shop ID number\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The item receives a review written by the user.*
+    1.  _Member: Chooses an item from bought items_
 
-<!-- -->
+    2.  _Member: Writes a review for this item and sends it or rates it_
 
-4.  ***<u>Parameters:</u>** item ID number, shop ID number*
+6.  **_<u>Alternatives:</u>_**
 
-5.  ***<u>Actions:</u>***
+    1.  _Member rates one of the items he bought._
 
-<!-- -->
+    2.  _Member writes a review for an item he didn’t receive._
 
-1.  *Member: Chooses an item from bought items*
-
-2.  *Member: Writes a review for this item and sends it or rates it*
-
-<!-- -->
-
-6.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *Member rates one of the items he bought.*
-
-2.  *Member writes a review for an item he didn’t receive.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1478,40 +1251,28 @@ used</em></td>
 
 ### II.3.5 Sending messages to the store
 
-1.  ***<u>Actors:</u>** Member*
+1.  **\*<u>Actors:</u>** Member\*
 
-2.  ***<u>Post conditions:</u>***
+2.  **_<u>Post conditions:</u>_**
 
-<!-- -->
+    1.  _The shop management staff can access the message sent by the
+        Member._
 
-1.  *The shop management staff can access the message sent by the
-    Member.*
+3.  **\*<u>Parameters:</u>** Shop ID number\*
 
-<!-- -->
+4.  **_<u>Actions:</u>_**
 
-3.  ***<u>Parameters:</u>** Shop ID number*
+    1.  _Member: Chooses a shop_
 
-4.  ***<u>Actions:</u>***
+    2.  _Member: Sends a message to the shop_
 
-<!-- -->
+5.  **_<u>Alternatives:</u>_**
 
-1.  *Member: Chooses a shop*
+    1.  _User writes a message to a closed store._
 
-2.  *Member: Sends a message to the shop*
+        1.  _An informative error message Is displayed._
 
-<!-- -->
-
-5.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *User writes a message to a closed store.*
-
-<!-- -->
-
-1.  *An informative error message Is displayed.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1544,35 +1305,25 @@ used</em></td>
 
 ### II.3.6 Submitting complaints
 
-1.  ***<u>Actors:</u>** Member*
+1.  **\*<u>Actors:</u>** Member\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The member made at least one order._
 
-1.  *The member made at least one order.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The administrator receives a complaint from the member._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** order ID number, complain text\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The administrator receives a complaint from the member.*
+    1.  _Member: Submits a complaint regarding an order the member made._
 
-<!-- -->
+    2.  _System: Sends the complaint to the administrator._
 
-4.  ***<u>Parameters:</u>** order ID number, complain text*
-
-5.  ***<u>Actions:</u>***
-
-<!-- -->
-
-1.  *Member: Submits a complaint regarding an order the member made.*
-
-2.  *System: Sends the complaint to the administrator.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1607,19 +1358,17 @@ member.</em></p></li>
 
 ### II.3.7/II.6.4 Browse personal purchase history.
 
-1.  ***<u>Actors:</u>** Member*
+1.  **\*<u>Actors:</u>** Member\*
 
-2.  ***<u>Parameters:</u>** Member’s id*
+2.  **\*<u>Parameters:</u>** Member’s id\*
 
-3.  ***<u>Actions:</u>***
+3.  **_<u>Actions:</u>_**
 
-<!-- -->
+    1.  _The member wants to browse his purchase history._
 
-1.  *The member wants to browse his purchase history.*
+    2.  _The system displays the member’s purchase history._
 
-2.  *The system displays the member’s purchase history.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1653,33 +1402,23 @@ displayed.</em></p></li>
 
 ### II.3.8 Accessing the account details and changing them
 
-1.  ***<u>Actors:</u>** Member*
+1.  **\*<u>Actors:</u>** Member\*
 
-2.  ***<u>Post-conditions:</u>***
+2.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _Member’s account details are changed (optional)_
 
-1.  *Member’s account details are changed (optional)*
+3.  **\*<u>Parameters:</u>** new account details(optional)\*
 
-<!-- -->
+4.  **_<u>Actions:</u>_**
 
-3.  ***<u>Parameters:</u>** new account details(optional)*
+    1.  _Member: checks his account details_
 
-4.  ***<u>Actions:</u>***
+5.  **_<u>Alternatives:</u>_**
 
-<!-- -->
+    1.  _Member: makes changes to the account details_
 
-1.  *Member: checks his account details*
-
-<!-- -->
-
-5.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *Member: makes changes to the account details*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1719,34 +1458,24 @@ displayed.</em></p></li>
 
 ### II.3.9 Upgrading security level
 
-1.  ***<u>Actors:</u>** Member*
+1.  **\*<u>Actors:</u>** Member\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The member’s account’s security level is not maximal._
 
-1.  *The member’s account’s security level is not maximal.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The security level of the member's account is upgraded._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** Security questions and answers to them\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The security level of the member's account is upgraded.*
+    1.  _Member: Upgrades his account security level and provides security
+        questions and answers_
 
-<!-- -->
-
-4.  ***<u>Parameters:</u>** Security questions and answers to them*
-
-5.  ***<u>Actions:</u>***
-
-<!-- -->
-
-1.  *Member: Upgrades his account security level and provides security
-    questions and answers*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -1781,86 +1510,70 @@ provide the security questions</em></td>
 
 ### II.4.1 Managing the store's inventory
 
-1.  ***<u>Actors:</u>** Store owner*
+1.  **\*<u>Actors:</u>** Store owner\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The store owner has inventory management permissions over the
+        specified store._
 
-1.  *The store owner has inventory management permissions over the
-    specified store.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The store's inventory is up to date._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** Store id\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The store's inventory is up to date.*
+    1.  _If the store owner wants to add a new product:_
 
-<!-- -->
+        1.  _The store owner enters the new product's name, serial number,
+            description, price, and quantity._
 
-4.  ***<u>Parameters:</u>** Store id*
+        2.  _The system adds the new product to the list of available
+            products of the store._
 
-5.  ***<u>Actions:</u>***
+        3.  _A message confirming the addition is displayed._
 
-<!-- -->
+    2.  _If the store owner wants to modify a product's details._
 
-1.  *If the store owner wants to add a new product:*
+        1.  _The store owner enters the product's serial number._
 
-    1.  *The store owner enters the new product's name, serial number,
-        description, price, and quantity.*
+        2.  _The store owner enters a new name/description/price._
 
-    2.  *The system adds the new product to the list of available
-        products of the store.*
+        3.  _The product's details are updated._
 
-    3.  *A message confirming the addition is displayed.*
+        4.  _A message confirming the modification is displayed._
 
-2.  *If the store owner wants to modify a product's details.*
+    3.  _If the store owner wants to remove a product._
 
-> *The store owner enters the product's serial number.*
+        1.  _The store owner enters the product's serial number._
 
-1.  *The store owner enters a new name/description/price.*
+        2.  _The product is removed._
 
-2.  *The product's details are updated.*
+        3.  _A message confirming the removal is displayed._
 
-3.  *A message confirming the modification is displayed.*
+6.  **_<u>Alternatives:</u>_**
 
-<!-- -->
+    1.  _If one of the following occurs:_
 
-3.  *If the store owner wants to remove a product.*
+        1.  _The store owner enters a blank name/ description._
 
-    1.  *The store owner enters the product's serial number.*
+        2.  _The store owner enters a serial number that belongs to another
+            product._
 
-    2.  *The product is removed.*
+        3.  _The store owner enters a price which is equal to 0 or
+            negative._
 
-    3.  *A message confirming the removal is displayed.*
+        4.  _The store owner enters a negative quantity._
 
-<!-- -->
+        5.  _A product with the entered serial number doesn’t exist._
 
-6.  ***<u>Alternatives:</u>***
+            1.  _An informative message is displayed._
 
-<!-- -->
+            2.  _The operation is aborted._
 
-1.  *If one of the following occurs:*
-
-    1.  *The store owner enters a blank name/ description.*
-
-    2.  *The store owner enters a serial number that belongs to another
-        product.*
-
-    3.  *The store owner enters a price which is equal to 0 or
-        negative.*
-
-    4.  *The store owner enters a negative quantity.*
-
-    5.  *A product with the entered serial number doesn’t exist.*
-
-        1.  *An informative message is displayed.*
-
-        2.  *The operation is aborted.*
-
-***<u>Acceptance test:</u>***
+**_<u>Acceptance test:</u>_**
 
 <table>
 <colgroup>
@@ -1900,35 +1613,25 @@ as quantity.</em></td>
 
 ### II.4.4 Store owner promotes another member to be a new store owner
 
-1.  ***<u>Actors:</u>** Store owner, Member*
+1.  **\*<u>Actors:</u>** Store owner, Member\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The store owner is logged in and the member is registered._
 
-1.  *The store owner is logged in and the member is registered.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The member becomes a new shop owner under the original shop owner._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** Member id\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The member becomes a new shop owner under the original shop owner.*
+    1.  _The owner promotes another member to be a new shop owner._
 
-<!-- -->
+    2.  _The member confirms his promotion._
 
-4.  ***<u>Parameters:</u>** Member id*
-
-5.  ***<u>Actions:</u>***
-
-<!-- -->
-
-1.  *The owner promotes another member to be a new shop owner.*
-
-2.  *The member confirms his promotion.*
-
-***<u>Acceptance test:</u>***
+**_<u>Acceptance test:</u>_**
 
 <table>
 <colgroup>
@@ -1964,44 +1667,29 @@ store owner at his store.</em></td>
 
 ### II.4.6 Store owner promotes another member to be a new store manager
 
-1.  ***<u>Actors:</u>** Store owner, Member*
+1.  **\*<u>Actors:</u>** Store owner, Member\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The store owner is logged in and the member is registered._
 
-1.  *The store owner is logged in and the member is registered.*
+3.  **_<u>Post-conditions:</u>_**
 
-<!-- -->
+    1.  _The member becomes a new shop manager under the original shop owner._
 
-3.  ***<u>Post-conditions:</u>***
+4.  **\*<u>Parameters:</u>** Member id.\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The member becomes a new shop manager under the original shop
-    owner.*
+    1.  _The owner promotes another member to be a new store manager._
 
-<!-- -->
+    2.  _The member confirms his promotion._
 
-4.  ***<u>Parameters:</u>** Member id.*
+6.  **_<u>Alternatives:</u>_**
 
-5.  ***<u>Actions:</u>***
+    1.  _The shop owner is notified that the member is not registered._
 
-<!-- -->
-
-1.  *The owner promotes another member to be a new store manager.*
-
-2.  *The member confirms his promotion.*
-
-<!-- -->
-
-6.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *The shop owner is notified that the member is not registered.*
-
-***<u>Acceptance test:</u>***
+**_<u>Acceptance test:</u>_**
 
 <table>
 <colgroup>
@@ -2038,46 +1726,32 @@ registered.</em></p></li>
 
 ### II.4.7 Store owner changes the permissions of a store manager
 
-1.  ***<u>Actors:</u>** <span dir="rtl"></span>Store owner, Store
-    manager*
+1.  **\*<u>Actors:</u>** <span dir="rtl"></span>Store owner, Store
+    manager\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The store owner logged in._
 
-1.  *The store owner logged in.*
+    2.  _The manager was promoted by the store owner or by someone that was
+        promoted by the store owner._
 
-2.  *The manager was promoted by the store owner or by someone that was
-    promoted by the store owner.*
+3.  **_<u>Post conditions:</u>_**
 
-<!-- -->
+    1.  _The manager's permissions are changed according to owner changes._
 
-3.  ***<u>Post conditions:</u>***
+4.  **\*<u>Parameters:</u>** Manager id.\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The manager's permissions are changed according to owner changes.*
+    1.  _The owner changes the permissions of a manager who is under him._
 
-<!-- -->
+6.  **_<u>Alternatives:</u>_**
 
-4.  ***<u>Parameters:</u>** Manager id.*
+    1.  _The shop owner is notified that he cannot change the manager's
+        permissions._
 
-5.  ***<u>Actions:</u>***
-
-<!-- -->
-
-1.  *The owner changes the permissions of a manager who is under him.*
-
-<!-- -->
-
-6.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *The shop owner is notified that he cannot change the manager's
-    permissions.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -2114,44 +1788,30 @@ manager's permissions.</em></p></li>
 
 ### II.4.9 Store founder closes his store
 
-1.  ***<u>Actors:</u>** Store founder*
+1.  **\*<u>Actors:</u>** Store founder\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The store founder is the member who opened the store in the
+        system._
 
-1.  *The store founder is the member who opened the store in the
-    system.*
+3.  **_<u>Post conditions:</u>_**
 
-<!-- -->
+    1.  _The shop is closed, and members of the system cannot view it._
 
-3.  ***<u>Post conditions:</u>***
+4.  **\*<u>Parameters:</u>** Store id.\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The shop is closed, and members of the system cannot view it.*
+    1.  _The founder closes the shop._
 
-<!-- -->
+    2.  _All the shop owners and managers are notified._
 
-4.  ***<u>Parameters:</u>** Store id.*
+6.  **_<u>Alternatives:</u>_**
 
-5.  ***<u>Actions:</u>***
+    1.  _The shop owner is notified that he cannot close the shop._
 
-<!-- -->
-
-1.  *The founder closes the shop.*
-
-2.  *All the shop owners and managers are notified.*
-
-<!-- -->
-
-6.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *The shop owner is notified that he cannot close the shop.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -2187,44 +1847,29 @@ shop.</em></p></li>
 
 ### II.4.11 Store owner requests information about the store
 
-1.  ***<u>Actors:</u>** <span dir="rtl"></span>Store owner*
+1.  **\*<u>Actors:</u>** <span dir="rtl"></span>Store owner\*
 
-2.  ***<u>Pre-conditions:</u>***
+2.  **_<u>Pre-conditions:</u>_**
 
-<!-- -->
+    1.  _The store owner is logged in._
 
-1.  *The store owner is logged in.*
+3.  **_<u>Post conditions:</u>_**
 
-<!-- -->
+    1.  _The store owner gets all the information that he asked for._
 
-3.  ***<u>Post conditions:</u>***
+4.  **\*<u>Parameters:</u>** Store id.\*
 
-<!-- -->
+5.  **_<u>Actions:</u>_**
 
-1.  *The store owner gets all the information that he asked for.*
+    1.  _The store owner views all the workers (store owners and managers) in the store._
 
-<!-- -->
+    2.  _The store owner views the permissions that store managers have._
 
-4.  ***<u>Parameters:</u>** Store id.*
+6.  **_<u>Alternative:</u>_**
 
-5.  ***<u>Actions:</u>***
+    1.  _The member is notified that he cannot view the information._
 
-<!-- -->
-
-1.  *The store owner views all the workers (store owners and managers)
-    in the store.*
-
-2.  *The store owner views the permissions that store managers have.*
-
-<!-- -->
-
-6.  ***<u>Alternative:</u>***
-
-<!-- -->
-
-1.  *The member is notified that he cannot view the information.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
@@ -2259,41 +1904,31 @@ information.</em></p></li>
 
 ### II.4.13/ II.6.4 Browse shop’s purchase history.
 
-1.  ***<u>Actors:</u>** Seller/Admin*
+1.  **\*<u>Actors:</u>** Seller/Admin\*
 
-2.  ***<u>Pre-conditions</u>**:*
+2.  **\*<u>Pre-conditions</u>**:\*
 
-<!-- -->
+    1.  _The seller has browsing permissions over the shop’s purchase
+        history._
 
-1.  *The seller has browsing permissions over the shop’s purchase
-    history.*
+    2.  _A shop with the given id exists._
 
-2.  *A shop with the given id exists.*
+3.  **\*<u>Parameters:</u>** Shop id\*
 
-<!-- -->
+4.  _<u>**Actions**:</u>_
 
-3.  ***<u>Parameters:</u>** Shop id*
+    1.  _The admin/seller wants to browse the purchase history of the shop._
 
-4.  *<u>**Actions**:</u>*
+    2.  _The system presents the shop’s purchase history to the
+        seller/admin._
 
-<!-- -->
+5.  **_<u>Alternatives:</u>_**
 
-1.  *The admin/seller wants to browse the purchase history of the shop.*
+    1.  _The shop doesn’t have previous purchases._
 
-2.  *The system presents the shop’s purchase history to the
-    seller/admin.*
+        1.  _An empty list is presented to the seller/admin._
 
-<!-- -->
-
-5.  ***<u>Alternatives:</u>***
-
-<!-- -->
-
-1.  *The shop doesn’t have previous purchases.*
-
-    1.  *An empty list is presented to the seller/admin.*
-
-***<u>Acceptance Tests</u>***
+**_<u>Acceptance Tests</u>_**
 
 <table>
 <colgroup>
