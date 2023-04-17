@@ -1,12 +1,12 @@
 ### I.1 Market initialization
 
-1.  **\*<u>Actors:</u>** User.\*
+1.  **<u>Actors:</u>** User.
 
 2.  **_<u>Post-conditions:</u>_**
 
     1.  _A market that compiles all integrity rules was initiated._
 
-3.  **\*<u>Actions</u>**:\*
+3.  **<u>Actions</u>**:
 
     1.  _The user enters the market._
 
@@ -14,7 +14,7 @@
 
 ### I.2. a. Modifying an external service connection
 
-1.  **\*<u>Actor</u>**: Admin\*
+1.  **<u>Actor</u>**: Admin
 
 2.  **_<u>Post-conditions:</u>_**
 
@@ -112,7 +112,7 @@ service.</em></td>
 
 ### I.2. b. Adding an external service connection
 
-1.  **\*<u>Actor:</u>** Admin\*
+1.  **<u>Actor:</u>** Admin
 
 2.  **_<u>Post-conditions:</u>_**
 
@@ -210,9 +210,9 @@ with the same name already exists.</em></td>
     1.  _An external service with the entered id doesn’t exist in the
         system._
 
-            1.  *An informative message is displayed.*
+        1.  _An informative message is displayed._
 
-            2.  *The modification is aborted.*
+        2.  _The modification is aborted._
 
 5.  _The connection is to the only delivery/payment service available in
     the system._
@@ -267,9 +267,9 @@ delivery service available in the system.</em></td>
 
 ### I.3 Process payment via external service
 
-1.  **\*<u>Actors:</u>** External payment system.\*
+1.  **<u>Actors:</u>** External payment system.
 
-2.  **\*<u>Pre-conditions</u>**:\*
+2.  **<u>Pre-conditions</u>**:
 
     1.  _A shipping is confirmed._
 
@@ -277,11 +277,11 @@ delivery service available in the system.</em></td>
 
     1.  _The payment was made._
 
-4.  **\*<u>Parameters</u>**: Transaction details (amount, credit card
+4.  **<u>Parameters</u>**: Transaction details (amount, credit card
     number, expiration date, cvc, full name and Id of the card’s
-    holder), payment service id.\*
+    holder), payment service id.
 
-5.  **\*<u>Actions</u>**:\*
+5.  **<u>Actions</u>**:
 
     1.  _The System approaches the external payment service._
 
@@ -290,7 +290,7 @@ delivery service available in the system.</em></td>
     2.  _The External payment service returns confirmation that the payment
         was successful._
 
-6.  **\*<u>Alternatives</u>**:\*
+6.  **<u>Alternatives</u>**:
 
     1.  _The billing failed._
 
@@ -334,9 +334,9 @@ payment was successful.</em></p></li>
 
 ### I.4 Process delivery via external service
 
-1.  \*<u>**Actors**:</u> External delivery system**.\***
+1.  <u>**Actors**:</u> External delivery system.
 
-2.  **\*<u>Pre-conditions</u>**:\*
+2.  **<u>Pre-conditions</u>**:
 
     1.  _The user has at least one item in his cart._
 
@@ -344,11 +344,11 @@ payment was successful.</em></p></li>
 
     1.  _The delivery was confirmed._
 
-4.  **\*<u>Parameters</u>**: Delivery details (receiver’s full name,
+4.  **<u>Parameters</u>**: Delivery details (receiver’s full name,
     phone number, address, and postal code), items to be delivered,
-    delivery service id.\*
+    delivery service id.
 
-5.  **\*<u>Actions</u>**:\*
+5.  **<u>Actions</u>**:
 
     1.  _The System approaches the external delivery service._
 
@@ -357,7 +357,7 @@ payment was successful.</em></p></li>
     2.  _The External delivery service returns a confirmation that the
         delivery is possible._
 
-6.  **\*<u>Alternatives</u>**:\*
+6.  **<u>Alternatives</u>**:
 
     1.  _The delivery is not possible._
 
@@ -397,9 +397,9 @@ delivery is possible.</em></p></li>
 
 ### I.5/I.6 Receiving a notification.
 
-1.  **\*<u>Actor:</u>** Member\*
+1.  **<u>Actor:</u>** Member
 
-2.  **\*<u>Pre-conditions</u>**:\*
+2.  **<u>Pre-conditions</u>**:
 
     1.  _An event that concerns the member occurred._
 
@@ -407,7 +407,7 @@ delivery is possible.</em></p></li>
 
     1.  _The member received the notification._
 
-4.  **\*<u>Actions</u>**:\*
+4.  **<u>Actions</u>**:
 
     1.  _The member was visiting the market at the time the event occurred._
 
@@ -419,8 +419,8 @@ delivery is possible.</em></p></li>
     1.  _The member was not visiting the market at the time the event
         occurred._
 
-            1.  *The member will receive the halted notification the next time he
-            logs in to the market.*
+        1.  _The member will receive the halted notification the next time he
+            logs in to the market._
 
 **_<u>Acceptance Tests</u>_**
 
@@ -463,13 +463,13 @@ of the purchase the next time he logs in to the market.</em></p></li>
 
 ### II.1.1 Enter as a guest
 
-1.  **\*<u>Actor:</u>** Unsigned user\*
+1.  **<u>Actor:</u>** Unsigned user
 
 2.  **_<u>Post-conditions:</u>_**
 
     1.  _A new guest instance will be created._
 
-3.  **\*<u>Actions</u>**:\*
+3.  **<u>Actions</u>**:
 
     1.  _Create a new guest object that is related to the client’s IP._
 
@@ -510,9 +510,9 @@ to enter as a guest</em></td>
 
 ### II.1.2 Logout
 
-1.  **\*<u>Actor:</u>** Member\*
+1.  **<u>Actor:</u>** Member
 
-2.  **\*<u>Pre-conditions</u>**:\*
+2.  **<u>Pre-conditions</u>**:
 
     1.  _The member is logged in._
 
@@ -520,7 +520,7 @@ to enter as a guest</em></td>
 
     1.  _The member is logged out._
 
-4.  **\*<u>Actions</u>**:\*
+4.  **<u>Actions</u>**:
 
     1.  _Remove the client information from the member object._
 
@@ -557,9 +557,9 @@ to enter as a guest</em></td>
 
 ### II.1.3 Sign-Up
 
-1.  **\*<u>Actor:</u>** Guest\*
+1.  **<u>Actor:</u>** Guest
 
-2.  **\*<u>Pre-conditions</u>**:\*
+2.  **<u>Pre-conditions</u>**:
 
     1.  _The user is a guest (not a member)._
 
@@ -568,9 +568,9 @@ to enter as a guest</em></td>
     1.  _A new member instance is created with the guest’s cart and
         purchases._
 
-4.  **\*<u>Parameters:</u>** Username, password.\*
+4.  **<u>Parameters:</u>** Username, password.
 
-5.  **\*<u>Actions</u>**:\*
+5.  **<u>Actions</u>**:
 
     1.  _Check if the username is available._
 
@@ -626,9 +626,9 @@ to enter as a guest</em></td>
 
 ### II.1.4 Login
 
-1.  **\*<u>Actor:</u>** Guest\*
+1.  **<u>Actor:</u>** Guest
 
-2.  **\*<u>Pre-conditions</u>**:\*
+2.  **<u>Pre-conditions</u>**:
 
     1.  _The user is a guest (not a member)_
 
@@ -636,9 +636,9 @@ to enter as a guest</em></td>
 
     1.  _The guest is logged in._
 
-4.  **\*<u>Parameters:</u>** Username, password.\*
+4.  **<u>Parameters:</u>** Username, password.
 
-5.  **\*<u>Actions</u>**:\*
+5.  **<u>Actions</u>**:
 
     1.  _Check for a member with the same username and password as given._
 
@@ -694,9 +694,9 @@ and password</em></td>
 
 ### II.2.1 Getting shops and products information
 
-1.  **\*<u>Actor:</u>** User\*
+1.  **<u>Actor:</u>** User
 
-2.  **\*<u>Actions</u>**:\*
+2.  **<u>Actions</u>**:
 
     1.  _Get all the stores and their products._
 
@@ -728,11 +728,11 @@ and password</em></td>
 
 ### II.2.2 Searching products
 
-1.  **\*<u>Actor:</u>** User\*
+1.  **<u>Actor:</u>** User
 
-2.  **\*<u>Parameters:</u>** Search string, list of constraints\*
+2.  **<u>Parameters:</u>** Search string, list of constraints
 
-3.  **\*<u>Actions</u>**:\*
+3.  **<u>Actions</u>**:
 
     1.  _Get all products from every store._
 
@@ -801,14 +801,14 @@ filters</em></td>
 
 ### II.2.3 Adding a new item to the basket
 
-1.  **\*<u>Actors:</u>** User\*
+1.  **<u>Actors:</u>** User
 
 2.  **_<u>Post-conditions:</u>_**
 
     1.  _An item with a given ID is added to the shop’s basket that belongs
         to the User._
 
-3.  **\*<u>Parameters:</u>** Item ID number, shop ID number\*
+3.  **<u>Parameters:</u>** Item ID number, shop ID number
 
 4.  **_<u>Actions:</u>_**
 
@@ -852,7 +852,7 @@ another (not the actor) user.</em></td>
 
 ### II.2.4 Removing an item from the basket
 
-1.  **\*<u>Actors:</u>** User\*
+1.  **<u>Actors:</u>** User
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -863,7 +863,7 @@ another (not the actor) user.</em></td>
     1.  _An item with a given ID is removed from the shop’s basket that
         belongs to the User._
 
-4.  **\*<u>Parameters:</u>** Item ID number, shop ID number\*
+4.  **<u>Parameters:</u>** Item ID number, shop ID number
 
 5.  **_<u>Actions:</u>_**
 
@@ -919,9 +919,9 @@ another (not the actor) user.</em></td>
 
 ### II.2.5 Purchase a shopping cart
 
-1.  **\*<u>Actor:</u>** User\*
+1.  **<u>Actor:</u>** User
 
-2.  **\*<u>Pre-Conditions</u>**:\*
+2.  **<u>Pre-Conditions</u>**:
 
     1.  _The user has at least one item in his shopping cart_
 
@@ -934,90 +934,90 @@ another (not the actor) user.</em></td>
     3.  _The purchase is documented in the user’s and in the shop’s purchase
         history._
 
-4.  **\*<u>Parameters:</u>** Shopping cart, user id\*
+4.  **<u>Parameters:</u>** Shopping cart, user id
 
-5.  **\*<u>Actions</u>**:\*
+5.  **<u>Actions</u>**:
 
     1.  _The user wants to purchase the items in his shopping cart._
 
     2.  _For each shopping basket in the shopping cart:_
 
-6.  _The system verifies that the purchase policy of the store is
-    adhered to._
+    3.  _The system verifies that the purchase policy of the store is
+        adhered to._
 
-7.  _The system verifies that the quantity of each item in the basket
-    doesn’t exceed the amount in stock._
+    4.  _The system verifies that the quantity of each item in the basket
+        doesn’t exceed the amount in stock._
 
-8.  _[(See Check availability in stock)](\l)The system displays both
-    full and final prices of the items in the shopping basket according
-    to the store’s discount policy._
+    5.  _[(See Check availability in stock)](\l)The system displays both
+        full and final prices of the items in the shopping basket according
+        to the store’s discount policy._
 
-9.  _The system displays the total price of the purchase._
+    6.  _The system displays the total price of the purchase._
 
-10. _The user chooses an available delivery service._
+    7.  _The user chooses an available delivery service._
 
-11. _The user enters the receiver’s full name, phone number, address,
-    and postal code._
+    8.  _The user enters the receiver’s full name, phone number, address,
+        and postal code._
 
-12. _The shipping is confirmed by the delivery service._
+    9.  _The shipping is confirmed by the delivery service._
 
-13. _The user chooses a payment service._
+    10. _The user chooses a payment service._
 
-14. _The user enters payment details: credit card number, expiration
-    date, cvc, full name and Id of the card’s holder._
+    11. _The user enters payment details: credit card number, expiration
+        date, cvc, full name and Id of the card’s holder._
 
-15. _The system approaches an external payment service._
+    12. _The system approaches an external payment service._
 
-16. _The payment is confirmed by the payment service._
+    13. _The payment is confirmed by the payment service._
 
-17. _For each shopping basket in the shopping cart:_
+    14. _For each shopping basket in the shopping cart:_
 
-    1.  _The appropriate store’s inventory is updated._
+        1.  _The appropriate store’s inventory is updated._
 
-    2.  _The system notifies the appropriate shop’s owners that items were
-        purchased from their shop._
+        2.  _The system notifies the appropriate shop’s owners that items were
+            purchased from their shop._
 
-18. _The system displays a purchase confirmation message to the user._
+    15. _The system displays a purchase confirmation message to the user._
 
-19. _The seller receives his payment._
+    16. _The seller receives his payment._
 
-20. _The shopping cart is emptied._
+    17. _The shopping cart is emptied._
 
-21. **_<u>Alternatives:</u>_**
+    18. **_<u>Alternatives:</u>_**
 
-    1.  _At least one of the shopping baskets doesn’t follow the purchase
-        policy of the appropriate store._
+        1.  _At least one of the shopping baskets doesn’t follow the purchase
+            policy of the appropriate store._
 
-            1.  *An informative message is displayed to the user.*
+            1.  _An informative message is displayed to the user._
 
-            2.  *The purchase is canceled.*
+            2.  _The purchase is canceled._
 
-    2.  _At least one of the items in the cart is out of stock._
+        2.  _At least one of the items in the cart is out of stock._
 
-        1.  _An informative message is displayed to the user._
+            1.  _An informative message is displayed to the user._
 
-        2.  _The purchase is canceled._
+            2.  _The purchase is canceled._
 
-    3.  _At least one of the details the user entered in step 5/8 is
-        invalid._
+        3.  _At least one of the details the user entered in step 5/8 is
+            invalid._
 
-            1.  *An informative message is displayed to the user.*
+            1.  _An informative message is displayed to the user._
 
-            2.  *The user re-enters the details.*
+            2.  _The user re-enters the details._
 
-            3.  *Continue to step 6/9 respectively.*
+            3.  _Continue to step 6/9 respectively._
 
-    4.  _The shipping is not confirmed by the external delivery service._
+        4.  _The shipping is not confirmed by the external delivery service._
 
-        1.  _An informative message is displayed to the user._
+            1.  _An informative message is displayed to the user._
 
-        2.  _Back to step 4._
+            2.  _Back to step 4._
 
-    5.  _The payment is rejected by the external payment service._
+        5.  _The payment is rejected by the external payment service._
 
-        1.  _An informative message is displayed to the user._
+            1.  _An informative message is displayed to the user._
 
-        2.  _Back to step 7._
+            2.  _Back to step 7._
 
 **_<u>Acceptance Tests</u>_**
 
@@ -1076,15 +1076,15 @@ stock.</em></td>
 
 #### <span dir="rtl"> </span>Check availability in stock
 
-1.  **\*<u>Actors:</u>** Store owner\*
+1.  **<u>Actors:</u>** Store owner
 
 2.  **_<u>Pre-conditions:</u>_**
 
     1.  _The store owner has inventory management permissions over the
         specified store._
 
-3.  **\*<u>Parameters:</u>** Store id, a list of products and the desired
-    quantities.\*
+3.  **<u>Parameters:</u>** Store id, a list of products and the desired
+    quantities.
 
 4.  **_<u>Actions:</u>_**
 
@@ -1103,9 +1103,9 @@ stock.</em></td>
 
 ### II.3.1 Log-out
 
-1.  **\*<u>Actors:</u>** Member\*
+1.  **<u>Actors:</u>** Member
 
-2.  **\*<u>Post conditions</u>**: The member is not logged in.\*
+2.  **<u>Post conditions</u>**: The member is not logged in.
 
 3.  **_<u>Actions:</u>_**
 
@@ -1144,13 +1144,13 @@ stock.</em></td>
 
 ### II.3.2 Opening a store
 
-1.  **\*<u>Actors:</u>** Member, System\*
+1.  **<u>Actors:</u>** Member, System
 
 2.  **_<u>Post-conditions:</u>_**
 
     1.  _The new store is opened with the member as its founder._
 
-3.  **\*<u>Parameters:</u>** Unique (unused) store name\*
+3.  **<u>Parameters:</u>** Unique (unused) store name
 
 4.  **_<u>Actions:</u>_**
 
@@ -1194,7 +1194,7 @@ used</em></td>
 
 ### II.3.3/II.3.4 Writing reviews about purchased products or rating the products
 
-1.  **\*<u>Actors:</u>** Member\*
+1.  **<u>Actors:</u>** Member
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1204,7 +1204,7 @@ used</em></td>
 
     1.  _The item receives a review written by the user._
 
-4.  **\*<u>Parameters:</u>** item ID number, shop ID number\*
+4.  **<u>Parameters:</u>** item ID number, shop ID number
 
 5.  **_<u>Actions:</u>_**
 
@@ -1251,14 +1251,14 @@ used</em></td>
 
 ### II.3.5 Sending messages to the store
 
-1.  **\*<u>Actors:</u>** Member\*
+1.  **<u>Actors:</u>** Member
 
 2.  **_<u>Post conditions:</u>_**
 
     1.  _The shop management staff can access the message sent by the
         Member._
 
-3.  **\*<u>Parameters:</u>** Shop ID number\*
+3.  **<u>Parameters:</u>** Shop ID number
 
 4.  **_<u>Actions:</u>_**
 
@@ -1305,7 +1305,7 @@ used</em></td>
 
 ### II.3.6 Submitting complaints
 
-1.  **\*<u>Actors:</u>** Member\*
+1.  **<u>Actors:</u>** Member
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1315,7 +1315,7 @@ used</em></td>
 
     1.  _The administrator receives a complaint from the member._
 
-4.  **\*<u>Parameters:</u>** order ID number, complain text\*
+4.  **<u>Parameters:</u>** order ID number, complain text
 
 5.  **_<u>Actions:</u>_**
 
@@ -1358,9 +1358,9 @@ member.</em></p></li>
 
 ### II.3.7/II.6.4 Browse personal purchase history.
 
-1.  **\*<u>Actors:</u>** Member\*
+1.  **<u>Actors:</u>** Member
 
-2.  **\*<u>Parameters:</u>** Member’s id\*
+2.  **<u>Parameters:</u>** Member’s id
 
 3.  **_<u>Actions:</u>_**
 
@@ -1402,13 +1402,13 @@ displayed.</em></p></li>
 
 ### II.3.8 Accessing the account details and changing them
 
-1.  **\*<u>Actors:</u>** Member\*
+1.  **<u>Actors:</u>** Member
 
 2.  **_<u>Post-conditions:</u>_**
 
     1.  _Member’s account details are changed (optional)_
 
-3.  **\*<u>Parameters:</u>** new account details(optional)\*
+3.  **<u>Parameters:</u>** new account details(optional)
 
 4.  **_<u>Actions:</u>_**
 
@@ -1458,7 +1458,7 @@ displayed.</em></p></li>
 
 ### II.3.9 Upgrading security level
 
-1.  **\*<u>Actors:</u>** Member\*
+1.  **<u>Actors:</u>** Member
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1468,7 +1468,7 @@ displayed.</em></p></li>
 
     1.  _The security level of the member's account is upgraded._
 
-4.  **\*<u>Parameters:</u>** Security questions and answers to them\*
+4.  **<u>Parameters:</u>** Security questions and answers to them
 
 5.  **_<u>Actions:</u>_**
 
@@ -1510,7 +1510,7 @@ provide the security questions</em></td>
 
 ### II.4.1 Managing the store's inventory
 
-1.  **\*<u>Actors:</u>** Store owner\*
+1.  **<u>Actors:</u>** Store owner
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1521,7 +1521,7 @@ provide the security questions</em></td>
 
     1.  _The store's inventory is up to date._
 
-4.  **\*<u>Parameters:</u>** Store id\*
+4.  **<u>Parameters:</u>** Store id
 
 5.  **_<u>Actions:</u>_**
 
@@ -1613,7 +1613,7 @@ as quantity.</em></td>
 
 ### II.4.4 Store owner promotes another member to be a new store owner
 
-1.  **\*<u>Actors:</u>** Store owner, Member\*
+1.  **<u>Actors:</u>** Store owner, Member
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1623,7 +1623,7 @@ as quantity.</em></td>
 
     1.  _The member becomes a new shop owner under the original shop owner._
 
-4.  **\*<u>Parameters:</u>** Member id\*
+4.  **<u>Parameters:</u>** Member id
 
 5.  **_<u>Actions:</u>_**
 
@@ -1667,7 +1667,7 @@ store owner at his store.</em></td>
 
 ### II.4.6 Store owner promotes another member to be a new store manager
 
-1.  **\*<u>Actors:</u>** Store owner, Member\*
+1.  **<u>Actors:</u>** Store owner, Member
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1677,7 +1677,7 @@ store owner at his store.</em></td>
 
     1.  _The member becomes a new shop manager under the original shop owner._
 
-4.  **\*<u>Parameters:</u>** Member id.\*
+4.  **<u>Parameters:</u>** Member id.
 
 5.  **_<u>Actions:</u>_**
 
@@ -1726,8 +1726,8 @@ registered.</em></p></li>
 
 ### II.4.7 Store owner changes the permissions of a store manager
 
-1.  **\*<u>Actors:</u>** <span dir="rtl"></span>Store owner, Store
-    manager\*
+1.  **<u>Actors:</u>** <span dir="rtl"></span>Store owner, Store
+    manager
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1740,7 +1740,7 @@ registered.</em></p></li>
 
     1.  _The manager's permissions are changed according to owner changes._
 
-4.  **\*<u>Parameters:</u>** Manager id.\*
+4.  **<u>Parameters:</u>** Manager id.
 
 5.  **_<u>Actions:</u>_**
 
@@ -1788,7 +1788,7 @@ manager's permissions.</em></p></li>
 
 ### II.4.9 Store founder closes his store
 
-1.  **\*<u>Actors:</u>** Store founder\*
+1.  **<u>Actors:</u>** Store founder
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1799,7 +1799,7 @@ manager's permissions.</em></p></li>
 
     1.  _The shop is closed, and members of the system cannot view it._
 
-4.  **\*<u>Parameters:</u>** Store id.\*
+4.  **<u>Parameters:</u>** Store id.
 
 5.  **_<u>Actions:</u>_**
 
@@ -1847,7 +1847,7 @@ shop.</em></p></li>
 
 ### II.4.11 Store owner requests information about the store
 
-1.  **\*<u>Actors:</u>** <span dir="rtl"></span>Store owner\*
+1.  **<u>Actors:</u>** <span dir="rtl"></span>Store owner
 
 2.  **_<u>Pre-conditions:</u>_**
 
@@ -1857,7 +1857,7 @@ shop.</em></p></li>
 
     1.  _The store owner gets all the information that he asked for._
 
-4.  **\*<u>Parameters:</u>** Store id.\*
+4.  **<u>Parameters:</u>** Store id.
 
 5.  **_<u>Actions:</u>_**
 
@@ -1904,16 +1904,16 @@ information.</em></p></li>
 
 ### II.4.13/ II.6.4 Browse shop’s purchase history.
 
-1.  **\*<u>Actors:</u>** Seller/Admin\*
+1.  **<u>Actors:</u>** Seller/Admin
 
-2.  **\*<u>Pre-conditions</u>**:\*
+2.  **<u>Pre-conditions</u>**:
 
     1.  _The seller has browsing permissions over the shop’s purchase
         history._
 
     2.  _A shop with the given id exists._
 
-3.  **\*<u>Parameters:</u>** Shop id\*
+3.  **<u>Parameters:</u>** Shop id
 
 4.  _<u>**Actions**:</u>_
 
