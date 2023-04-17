@@ -1,5 +1,3 @@
-# Responsibility assignment
-
 1.  *The constraint is enforced in the use case: **[II.1.3
     Sign-Up](#ii.1.3-sign-up)<u>.</u>***
 
