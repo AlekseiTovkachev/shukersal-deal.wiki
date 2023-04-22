@@ -17,7 +17,7 @@
 ![pic3](https://github.com/AlekseiTovkachev/shukersal-deal/blob/documentation_v0/docs/UseCase/pic3.png)
 
 6.  *The constraint is enforced in the diagram:*  
-[comment]: ![pic4](https://github.com/AlekseiTovkachev/shukersal-deal/blob/documentation_v0/docs/UseCase/Picture4.png)
+[comment]: <> ![pic4](https://github.com/AlekseiTovkachev/shukersal-deal/blob/documentation_v0/docs/UseCase/Picture4.png)
 
 7.  *The constraint is enforced in the diagram:*
 
