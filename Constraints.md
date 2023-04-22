@@ -25,7 +25,7 @@
 
 8.  *The constraint is enforced in the diagram:*
 
-![pic5](https://github.com/AlekseiTovkachev/shukersal-deal/blob/documentation_v0/docs/UseCase/pic4.png)
+![pic5](https://github.com/AlekseiTovkachev/shukersal-deal/blob/documentation_v0/docs/UseCase/pic6.png)
 
 9.  *The constraint is enforced in the use case: [**II.2.5 Purchase a
     shopping cart.**](#ii.2.5-purchase-a-shopping-cart)*
