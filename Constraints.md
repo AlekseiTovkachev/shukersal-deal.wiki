@@ -15,6 +15,7 @@
 5.  *The constraint is enforced in the diagram:*
 
 ![pic3](https://github.com/AlekseiTovkachev/shukersal-deal/blob/main/docs/draw.io%20%2B%20docx/constraints_pics/c5.png)
+(Shop founder is a shop owner)
 
 6.  *The constraint is enforced in the diagram:*
 
