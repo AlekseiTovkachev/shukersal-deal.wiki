@@ -1009,11 +1009,13 @@ another (not the actor) user.</em></td>
 
 6.  ***<u>Alternatives:</u>***
 
-    1.  *The purchase is canceled.*
+    1.  *The external payment system rejects the payment.*
+        
+        1.  *The purchase is canceled.*
 
-    2.  *The system performs rollback.*
+        2.  *The system performs rollback.*
 
-    3.  *An informative message is displayed to the user.*
+        3.  *An informative message is displayed to the user.*
 
 
 
