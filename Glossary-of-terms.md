@@ -2,8 +2,8 @@
 
 |                              |                                                                                                                                                                                                  |
 |------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ***Term***                   | ***Definition***                                                                                                                                                                                 |
-| ***User***                   | *A general term for a client of the market.*                                                                                                                                                     |
+| ***Term***                | ***Definition***                                                                                                                                                                                 |
+| ***User***                   | *A general term for a client of the market.*                                                                                                                                                    |
 | ***Guest***                  | *A user who has entered the market system but has not yet logged in.*                                                                                                                            |
 | ***Member***                 | *A user who is registered to the market and is currently logged in.*                                                                                                                             |
 | ***Shop founder***           | *A member who created a store.*                                                                                                                                                                  |
