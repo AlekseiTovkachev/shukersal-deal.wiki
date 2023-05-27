@@ -1,4 +1,4 @@
 ## White Diagram
-![White-Diagram](https://github.com/AlekseiTovkachev/shukersal-deal/blob/main/docs/draw.io%20+%20docx/WhiteDiagram1605.png?raw=true)
+![white_diagram](https://github.com/AlekseiTovkachev/shukersal-deal/blob/version_3/docs/draw.io%20+%20docx/WhiteDiagram2705.png?raw=true)
 ## Architecture Diagram
-![Architecture-Diagram](https://github.com/AlekseiTovkachev/shukersal-deal/blob/main/docs/draw.io%20%2B%20docx/architecturediagram1605.jpg)
+![architecture_diagram](https://github.com/AlekseiTovkachev/shukersal-deal/blob/version_3/docs/draw.io%20+%20docx/ArchitectureDiagram2705.png?raw=true)
